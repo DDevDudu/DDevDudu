@@ -1,16 +1,16 @@
-## Hi there 👋
+Olá! Bem-vindo(a) ao meu perfil 👋  
+Sou um Desenvolvedor de Software Júnior que busca aplicar minhas habilidades para ajudar equipes e empresas a alcançarem excelentes resultados por meio do código e da paixão por tecnologia.
 
-<!--
-**DDevDudu/DDevDudu** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Sempre em constante evolução.
 
-Here are some ideas to get you started:
+Em meus repositórios, você encontrará projetos que utilizam:
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<p align="left">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" width="40"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/php/php-original.svg" width="40"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jquery/jquery-original.svg" width="40"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bootstrap/bootstrap-original.svg" width="40"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/materializecss/materializecss-original.svg" width="40"/>
+</p>
+
+E muito mais.
